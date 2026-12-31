@@ -1,0 +1,34 @@
+{
+  "name": "featx-self-panel",
+  "version": "1.0.0",
+  "description": "Painel via bot para executar os comandos do Featx Self (Discord.js v14 + selfbot v13).",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/bot/deploy-commands.js",
+    "doctor": "node src/doctor.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "keywords": [
+    "discord.js",
+    "selfbot",
+    "painel",
+    "featx"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@snazzah/davey": "0.2.1",
+    "@trickstarcandina/discordjs-selfbot": "0.5.1",
+    "adm-zip": "^0.5.16",
+    "axios": "^1.7.9",
+    "discord.js": "^14.28.1",
+    "dotenv": "^17.2.3",
+    "form-data": "^4.0.4",
+    "undici": "^6.29.1"
+  }
+}
